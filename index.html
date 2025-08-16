@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- css stylesheet  -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- time -->
+    <h2>My First JavaScript</h2>
+
+    <button onclick="document.getElementById('time').innerHTML=Date();">Time and Date</button>
+    <p id="time"></p>
+
+
+    <!-- change light  -->
+    <button onclick="document.getElementById('theLight').src='image/pic_bulbon.gif' ">turn on the light</button>
+
+    <img src="image/pic_bulboff.gif" alt="" id="theLight">
+
+    <button onclick="document.getElementById('theLight').src='image/pic_bulboff.gif' ">turn off the light</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
